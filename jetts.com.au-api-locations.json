@@ -10177,11 +10177,7 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/nowra",
-      "campaigns": [
-        {
-          "id": 906
-        }
-      ]
+      "campaigns": []
     },
     {
       "id": 15048,
@@ -11802,9 +11798,6 @@
       },
       "urlPath": "/gyms/balcatta",
       "campaigns": [
-        {
-          "id": 893
-        },
         {
           "id": 907
         }
