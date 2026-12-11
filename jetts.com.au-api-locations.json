@@ -1944,7 +1944,8 @@
             "favoritePlan": "no"
           }
         ],
-        "locationType": "open"
+        "locationType": "open",
+        "newRejoinFlow": "no"
       },
       "urlPath": "/gyms/blackburn-north",
       "campaigns": [
