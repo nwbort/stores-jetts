@@ -7304,7 +7304,8 @@
             "favoritePlan": "no"
           }
         ],
-        "locationType": "open"
+        "locationType": "open",
+        "newRejoinFlow": "yes"
       },
       "urlPath": "/gyms/birtinya",
       "campaigns": [
