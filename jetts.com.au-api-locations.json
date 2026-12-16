@@ -5393,35 +5393,14 @@
             },
             {
               "image": {
-                "url": "https://storage-prod.twotaps.io/uploads/images/4be98c1e-adb1-4735-8fce-dde394eb3e4d/Profile-Bd-Presentation.png?cx=0&cy=0&cw=1436.4&ch=1080",
+                "url": "",
                 "type": "Image",
-                "cropX": 0,
-                "cropY": 0,
-                "width": 1920,
-                "height": 1080,
+                "width": 0,
+                "height": 0,
                 "altText": "Coach Lucy ",
-                "fileName": "Profile-Bd-Presentation.png",
+                "fileName": "",
                 "mimeType": "",
-                "cropWidth": 1436.4,
-                "cropHeight": 1080,
-                "sizeInBytes": 1302278
-              },
-              "videoUrl": ""
-            },
-            {
-              "image": {
-                "url": "https://storage-prod.twotaps.io/uploads/images/6402a170-f981-41cd-8f2b-99cbb6483cb0/OUR-GROUPS-ARE-FREE-TO-JOIN.png?cx=0&cy=17.2&cw=1650&ch=1240.6",
-                "type": "Image",
-                "cropX": 0,
-                "cropY": 17.2,
-                "width": 1650,
-                "height": 1275,
-                "altText": "Group Timetable ",
-                "fileName": "OUR-GROUPS-ARE-FREE-TO-JOIN.png",
-                "mimeType": "",
-                "cropWidth": 1650,
-                "cropHeight": 1240.6,
-                "sizeInBytes": 1665842
+                "sizeInBytes": 0
               },
               "videoUrl": ""
             },
@@ -5507,6 +5486,57 @@
                 "cropWidth": 1021.44,
                 "cropHeight": 768,
                 "sizeInBytes": 227585
+              },
+              "videoUrl": ""
+            },
+            {
+              "image": {
+                "url": "https://storage-prod.twotaps.io/uploads/images/608f4946-075f-4afb-aaf7-2086e2656d86/Matt-MCGill-PT-Profile-image.png?cx=137.95&cy=0&cw=1436.4&ch=1080",
+                "type": "Image",
+                "cropX": 137.95,
+                "cropY": 0,
+                "width": 1920,
+                "height": 1080,
+                "altText": "Personal trainer Matt McGill promotional graphic featuring contact details, training specialties, a QR code, and photos of Matt coaching and weight training at Jetts Fitness Sevenoaks.",
+                "fileName": "Matt-MCGill-PT-Profile-image.png",
+                "mimeType": "",
+                "cropWidth": 1436.4,
+                "cropHeight": 1080,
+                "sizeInBytes": 1801459
+              },
+              "videoUrl": ""
+            },
+            {
+              "image": {
+                "url": "https://storage-prod.twotaps.io/uploads/images/cbca6d6d-e626-4f75-a6a1-b926a5fe734d/Profile-Bd-Presentation-3.jpg?cx=157.27&cy=0&cw=1436.4&ch=1080",
+                "type": "Image",
+                "cropX": 157.27,
+                "cropY": 0,
+                "width": 1920,
+                "height": 1080,
+                "altText": "Promotional flyer for Lucy Young, personal trainer and women's health coach, featuring her qualifications, contact details, and photos of her working with clients at Jetts Fitness.",
+                "fileName": "Profile-Bd-Presentation-3.jpg",
+                "mimeType": "",
+                "cropWidth": 1436.4,
+                "cropHeight": 1080,
+                "sizeInBytes": 341057
+              },
+              "videoUrl": ""
+            },
+            {
+              "image": {
+                "url": "https://storage-prod.twotaps.io/uploads/images/6377477d-f476-4a61-ade3-5bc136a1eebf/New-FG-A-Team-image-.jpg?cx=49.4&cy=0&cw=1649.2&ch=1240",
+                "type": "Image",
+                "cropX": 49.4,
+                "cropY": 0,
+                "width": 1748,
+                "height": 1240,
+                "altText": "Six Jetts Fitness staff members standing together, smiling in a gym with colorful names above their heads and a Jetts Fitness logo in the corner.",
+                "fileName": "New-FG-A-Team-image-.jpg",
+                "mimeType": "",
+                "cropWidth": 1649.2,
+                "cropHeight": 1240,
+                "sizeInBytes": 363926
               },
               "videoUrl": ""
             }
