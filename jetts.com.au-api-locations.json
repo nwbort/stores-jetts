@@ -7969,6 +7969,13 @@
             }
           ]
         },
+        "planDescriptions": [
+          {
+            "planTitleMatch": "",
+            "inclusions": [],
+            "favoritePlan": "no"
+          }
+        ],
         "locationType": "open"
       },
       "urlPath": "/gyms/lilydale",
@@ -8136,10 +8143,10 @@
           "items": [
             {
               "image": {
-                "url": "https://storage-prod.twotaps.io/uploads/images/682718d8-6478-4a08-8996-274c727f6e24/2025093011461511.jpg?cx=0&cy=872.18&cw=3000&ch=2255.64",
+                "url": "https://storage-prod.twotaps.io/uploads/images/682718d8-6478-4a08-8996-274c727f6e24/2025093011461511.jpg?cx=0&cy=617.79&cw=3000&ch=2255.64",
                 "type": "Image",
                 "cropX": 0,
-                "cropY": 872.18,
+                "cropY": 617.79,
                 "width": 3000,
                 "height": 4000,
                 "altText": "Our community",
@@ -8153,10 +8160,10 @@
             },
             {
               "image": {
-                "url": "https://storage-prod.twotaps.io/uploads/images/b1f87f31-85e4-4517-bfe9-fe1c8a1af2af/Copy-of--2-WEEKS-FREE-1-1.png?cx=0&cy=118.49&cw=1056&ch=793.98",
+                "url": "https://storage-prod.twotaps.io/uploads/images/b1f87f31-85e4-4517-bfe9-fe1c8a1af2af/Copy-of--2-WEEKS-FREE-1-1.png?cx=0&cy=135.01&cw=1056&ch=793.98",
                 "type": "Image",
                 "cropX": 0,
-                "cropY": 118.49,
+                "cropY": 135.01,
                 "width": 1056,
                 "height": 1076,
                 "altText": "Join with a friend-  Get MATES RATES",
@@ -8187,13 +8194,13 @@
             },
             {
               "image": {
-                "url": "https://storage-prod.twotaps.io/uploads/images/8c83215b-a526-488c-a2d8-30758e379fa6/thecrewbw.png?cx=0&cy=872.18&cw=3000&ch=2255.64",
+                "url": "https://storage-prod.twotaps.io/uploads/images/8c83215b-a526-488c-a2d8-30758e379fa6/thecrewbw.png?cx=0&cy=819.55&cw=3000&ch=2255.64",
                 "type": "Image",
                 "cropX": 0,
-                "cropY": 872.18,
+                "cropY": 819.55,
                 "width": 3000,
                 "height": 4000,
-                "altText": "gym crew",
+                "altText": "Three people smiling for a selfie inside a gym, surrounded by fitness equipment, wearing athletic clothing and appearing happy after a workout.",
                 "fileName": "thecrewbw.png",
                 "mimeType": "",
                 "cropWidth": 3000,
@@ -8228,7 +8235,8 @@
             "favoritePlan": "no"
           }
         ],
-        "locationType": "open"
+        "locationType": "open",
+        "newRejoinFlow": ""
       },
       "urlPath": "/gyms/mango-hill",
       "campaigns": [
@@ -9172,9 +9180,6 @@
       "campaigns": [
         {
           "id": 924
-        },
-        {
-          "id": 891
         }
       ]
     },
