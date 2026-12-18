@@ -8143,86 +8143,86 @@
           "items": [
             {
               "image": {
-                "url": "https://storage-prod.twotaps.io/uploads/images/682718d8-6478-4a08-8996-274c727f6e24/2025093011461511.jpg?cx=0&cy=617.79&cw=3000&ch=2255.64",
+                "url": "https://storage-prod.twotaps.io/uploads/images/1cc4d444-393d-4c3a-910e-569a05ea0aa4/1.jpg?cx=241.8&cy=0&cw=1436.4&ch=1080",
                 "type": "Image",
-                "cropX": 0,
-                "cropY": 617.79,
-                "width": 3000,
-                "height": 4000,
-                "altText": "Our community",
-                "fileName": "2025093011461511.jpg",
-                "mimeType": "",
-                "cropWidth": 3000,
-                "cropHeight": 2255.64,
-                "sizeInBytes": 11768214
-              },
-              "videoUrl": ""
-            },
-            {
-              "image": {
-                "url": "https://storage-prod.twotaps.io/uploads/images/b1f87f31-85e4-4517-bfe9-fe1c8a1af2af/Copy-of--2-WEEKS-FREE-1-1.png?cx=0&cy=135.01&cw=1056&ch=793.98",
-                "type": "Image",
-                "cropX": 0,
-                "cropY": 135.01,
-                "width": 1056,
-                "height": 1076,
-                "altText": "Join with a friend-  Get MATES RATES",
-                "fileName": "Copy-of--2-WEEKS-FREE-1-1.png",
-                "mimeType": "",
-                "cropWidth": 1056,
-                "cropHeight": 793.98,
-                "sizeInBytes": 1164346
-              },
-              "videoUrl": ""
-            },
-            {
-              "image": {
-                "url": "https://storage-prod.twotaps.io/uploads/images/0767c709-0132-4836-ae36-94cccb03f502/Untitled-design-11.png?cx=0&cy=60.3&cw=1930&ch=1451.13",
-                "type": "Image",
-                "cropX": 0,
-                "cropY": 60.3,
-                "width": 1930,
-                "height": 2048,
-                "altText": "Our community",
-                "fileName": "Untitled-design-11.png",
-                "mimeType": "",
-                "cropWidth": 1930,
-                "cropHeight": 1451.13,
-                "sizeInBytes": 4259646
-              },
-              "videoUrl": ""
-            },
-            {
-              "image": {
-                "url": "https://storage-prod.twotaps.io/uploads/images/8c83215b-a526-488c-a2d8-30758e379fa6/thecrewbw.png?cx=0&cy=819.55&cw=3000&ch=2255.64",
-                "type": "Image",
-                "cropX": 0,
-                "cropY": 819.55,
-                "width": 3000,
-                "height": 4000,
-                "altText": "Three people smiling for a selfie inside a gym, surrounded by fitness equipment, wearing athletic clothing and appearing happy after a workout.",
-                "fileName": "thecrewbw.png",
-                "mimeType": "",
-                "cropWidth": 3000,
-                "cropHeight": 2255.64,
-                "sizeInBytes": 5176240
-              },
-              "videoUrl": ""
-            },
-            {
-              "image": {
-                "url": "https://storage-prod.twotaps.io/uploads/images/a18d6bbd-b1ec-4cdc-b67c-4e9d6f796248/2025100917490111.jpg?cx=0&cy=0&cw=2518&ch=1893.23",
-                "type": "Image",
-                "cropX": 0,
+                "cropX": 241.8,
                 "cropY": 0,
-                "width": 2518,
-                "height": 2974,
-                "altText": "Our community",
-                "fileName": "2025100917490111.jpg",
+                "width": 1920,
+                "height": 1080,
+                "altText": "1",
+                "fileName": "1.jpg",
                 "mimeType": "",
-                "cropWidth": 2518,
-                "cropHeight": 1893.23,
-                "sizeInBytes": 7559908
+                "cropWidth": 1436.4,
+                "cropHeight": 1080,
+                "sizeInBytes": 426113
+              },
+              "videoUrl": ""
+            },
+            {
+              "image": {
+                "url": "https://storage-prod.twotaps.io/uploads/images/48cb870b-87b1-47dc-8a87-1db722aed300/2.jpg?cx=241.8&cy=0&cw=1436.4&ch=1080",
+                "type": "Image",
+                "cropX": 241.8,
+                "cropY": 0,
+                "width": 1920,
+                "height": 1080,
+                "altText": "2",
+                "fileName": "2.jpg",
+                "mimeType": "",
+                "cropWidth": 1436.4,
+                "cropHeight": 1080,
+                "sizeInBytes": 396901
+              },
+              "videoUrl": ""
+            },
+            {
+              "image": {
+                "url": "https://storage-prod.twotaps.io/uploads/images/236304da-16b7-4ffd-ba53-aa8f8e4682a6/3.jpg?cx=241.8&cy=0&cw=1436.4&ch=1080",
+                "type": "Image",
+                "cropX": 241.8,
+                "cropY": 0,
+                "width": 1920,
+                "height": 1080,
+                "altText": "3",
+                "fileName": "3.jpg",
+                "mimeType": "",
+                "cropWidth": 1436.4,
+                "cropHeight": 1080,
+                "sizeInBytes": 428362
+              },
+              "videoUrl": ""
+            },
+            {
+              "image": {
+                "url": "https://storage-prod.twotaps.io/uploads/images/e373afe3-aee3-40f7-b6c1-b6a695b7cb4f/4.jpg?cx=241.8&cy=0&cw=1436.4&ch=1080",
+                "type": "Image",
+                "cropX": 241.8,
+                "cropY": 0,
+                "width": 1920,
+                "height": 1080,
+                "altText": "4",
+                "fileName": "4.jpg",
+                "mimeType": "",
+                "cropWidth": 1436.4,
+                "cropHeight": 1080,
+                "sizeInBytes": 265990
+              },
+              "videoUrl": ""
+            },
+            {
+              "image": {
+                "url": "https://storage-prod.twotaps.io/uploads/images/053a5fde-4bc2-4784-9d3a-3238773c7a35/5.jpg?cx=241.8&cy=0&cw=1436.4&ch=1080",
+                "type": "Image",
+                "cropX": 241.8,
+                "cropY": 0,
+                "width": 1920,
+                "height": 1080,
+                "altText": "5",
+                "fileName": "5.jpg",
+                "mimeType": "",
+                "cropWidth": 1436.4,
+                "cropHeight": 1080,
+                "sizeInBytes": 319523
               },
               "videoUrl": ""
             }
@@ -16023,7 +16023,21 @@
           ]
         },
         "locGallery": {
-          "items": []
+          "items": [
+            {
+              "image": {
+                "url": "",
+                "type": "Image",
+                "width": 0,
+                "height": 0,
+                "altText": "",
+                "fileName": "",
+                "mimeType": "",
+                "sizeInBytes": 0
+              },
+              "videoUrl": "https://youtube.com/shorts/RICqtTfhaGE?feature=share"
+            }
+          ]
         },
         "planDescriptions": [
           {
@@ -16032,7 +16046,8 @@
             "favoritePlan": "no"
           }
         ],
-        "locationType": "open"
+        "locationType": "open",
+        "newRejoinFlow": ""
       },
       "urlPath": "/gyms/toronto",
       "campaigns": []
