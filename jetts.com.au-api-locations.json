@@ -6424,66 +6424,103 @@
           "items": [
             {
               "image": {
-                "url": "https://storage-prod.twotaps.io/uploads/images/e91593b8-1b2f-426b-9b4d-5fa78078d195/WEB-Jetts-018.jpeg?",
+                "url": "https://storage-prod.twotaps.io/uploads/images/6f05ea6b-5fa4-43c0-8dc2-7dd722b39e18/DSC07455-HDR.jpg?cx=114.28&cy=0&cw=1819.44&ch=1368",
                 "type": "Image",
-                "width": 1366,
-                "height": 2048,
-                "altText": "Gym floor",
-                "fileName": "WEB-Jetts-018.jpeg",
+                "cropX": 114.28,
+                "cropY": 0,
+                "width": 2048,
+                "height": 1368,
+                "altText": "Modern gym with treadmills, stair climber machines, exercise bikes, and large windows. A motivational quote on the wall reads, 'Stronger Than Yesterday.'",
+                "fileName": "DSC07455-HDR.jpg",
                 "mimeType": "",
-                "sizeInBytes": 2313974
+                "cropWidth": 1819.44,
+                "cropHeight": 1368,
+                "sizeInBytes": 997479
               },
               "videoUrl": ""
             },
             {
               "image": {
-                "url": "https://storage-prod.twotaps.io/uploads/images/004ca9fd-0a31-4ee3-9b1a-960d3bb33984/WEB-Jetts-002.jpeg?",
+                "url": "https://storage-prod.twotaps.io/uploads/images/26d55044-b307-411e-859e-902fe85ca6c8/DSC07495-HDR.jpg?cx=114.28&cy=0&cw=1819.44&ch=1368",
                 "type": "Image",
-                "width": 1366,
-                "height": 2048,
-                "altText": "PT Rob",
-                "fileName": "WEB-Jetts-002.jpeg",
+                "cropX": 114.28,
+                "cropY": 0,
+                "width": 2048,
+                "height": 1368,
+                "altText": "Modern gym interior with various exercise machines, large windows providing natural light, and motivational wall art.",
+                "fileName": "DSC07495-HDR.jpg",
                 "mimeType": "",
-                "sizeInBytes": 973652
+                "cropWidth": 1819.44,
+                "cropHeight": 1368,
+                "sizeInBytes": 957838
               },
               "videoUrl": ""
             },
             {
               "image": {
-                "url": "https://storage-prod.twotaps.io/uploads/images/f811e958-652f-41ec-b0d8-98f2623030de/WEB-Jetts-016.jpeg?",
+                "url": "https://storage-prod.twotaps.io/uploads/images/bae07132-14bb-4291-8d50-ac88ca4a196a/DSC07536.jpg?cx=114.28&cy=0&cw=1819.44&ch=1368",
                 "type": "Image",
-                "width": 1366,
-                "height": 2048,
-                "altText": "Pinload",
-                "fileName": "WEB-Jetts-016.jpeg",
+                "cropX": 114.28,
+                "cropY": 0,
+                "width": 2048,
+                "height": 1368,
+                "altText": "Spacious, modern gym with various weight machines, cardio equipment, and large windows providing natural light.",
+                "fileName": "DSC07536.jpg",
                 "mimeType": "",
-                "sizeInBytes": 2228814
+                "cropWidth": 1819.44,
+                "cropHeight": 1368,
+                "sizeInBytes": 785620
               },
               "videoUrl": ""
             },
             {
               "image": {
-                "url": "https://storage-prod.twotaps.io/uploads/images/96299d80-75f4-41fb-a6d0-86289663b905/WEB-Jetts-009.jpeg?",
+                "url": "https://storage-prod.twotaps.io/uploads/images/760d16c3-4eee-40a4-84b3-47c6be1b6a60/DSC07515-HDR.jpg?cx=114.28&cy=0&cw=1819.44&ch=1368",
                 "type": "Image",
-                "width": 1366,
-                "height": 2048,
-                "altText": "people",
-                "fileName": "WEB-Jetts-009.jpeg",
+                "cropX": 114.28,
+                "cropY": 0,
+                "width": 2048,
+                "height": 1368,
+                "altText": "Modern gym with large windows, natural light, and various weight machines and exercise equipment arranged neatly across the room.",
+                "fileName": "DSC07515-HDR.jpg",
                 "mimeType": "",
-                "sizeInBytes": 1304804
+                "cropWidth": 1819.44,
+                "cropHeight": 1368,
+                "sizeInBytes": 815427
               },
               "videoUrl": ""
             },
             {
               "image": {
-                "url": "https://storage-prod.twotaps.io/uploads/images/a732ec90-cd94-4168-bd40-8316cc9c7dcf/WEB-Jetts-008.jpeg?",
+                "url": "https://storage-prod.twotaps.io/uploads/images/e858f4f3-84d8-4ecc-a370-51200494d2cb/DSC07546.jpg?cx=114.28&cy=0&cw=1819.44&ch=1368",
                 "type": "Image",
-                "width": 1366,
-                "height": 2048,
-                "altText": "Weights",
-                "fileName": "WEB-Jetts-008.jpeg",
+                "cropX": 114.28,
+                "cropY": 0,
+                "width": 2048,
+                "height": 1368,
+                "altText": "Two men standing at a counter in front of a Jetts Fitness Freedom sign, likely inside a gym reception area.",
+                "fileName": "DSC07546.jpg",
                 "mimeType": "",
-                "sizeInBytes": 1317699
+                "cropWidth": 1819.44,
+                "cropHeight": 1368,
+                "sizeInBytes": 361271
+              },
+              "videoUrl": ""
+            },
+            {
+              "image": {
+                "url": "https://storage-prod.twotaps.io/uploads/images/2334f01a-7e5a-46a4-9d98-c53f264b7ebc/DSC07560-HDR.jpg?cx=114.28&cy=0&cw=1819.44&ch=1368",
+                "type": "Image",
+                "cropX": 114.28,
+                "cropY": 0,
+                "width": 2048,
+                "height": 1368,
+                "altText": "Interior of a modern gym featuring weight benches, racks of dumbbells, mirrors, and ample lighting, creating a clean and organized workout space.",
+                "fileName": "DSC07560-HDR.jpg",
+                "mimeType": "",
+                "cropWidth": 1819.44,
+                "cropHeight": 1368,
+                "sizeInBytes": 782871
               },
               "videoUrl": ""
             }
@@ -10942,6 +10979,13 @@
         "locGallery": {
           "items": []
         },
+        "planDescriptions": [
+          {
+            "planTitleMatch": "",
+            "inclusions": [],
+            "favoritePlan": "no"
+          }
+        ],
         "locationType": "open"
       },
       "urlPath": "/gyms/point-cook",
@@ -12467,7 +12511,6 @@
             "Functional Training Zone",
             "Exercise Physiologist",
             "Free Cold Filtered Water",
-            "Newly Refurbished",
             "Jetts Merchandise",
             "Free Parking",
             "Private Bathrooms",
@@ -12478,91 +12521,109 @@
           "items": [
             {
               "image": {
-                "url": "https://storage-prod.twotaps.io/uploads/images/0d9bd98a-1a78-415c-856f-41c0fe2fa688/Copy-of-IMG3760.jpg?",
+                "url": "https://storage-prod.twotaps.io/uploads/images/90c3329e-ad6d-4ae9-be48-5fe845e22f0c/DSC07640-HDR.jpg?cx=479.74&cy=0&cw=2851.52&ch=2144",
                 "type": "Image",
-                "width": 1536,
-                "height": 1920,
-                "altText": "People",
-                "fileName": "Copy-of-IMG3760.jpg",
+                "cropX": 479.74,
+                "cropY": 0,
+                "width": 3811,
+                "height": 2144,
+                "altText": "Modern gym interior with free weights, benches, and fitness equipment, featuring motivational posters, red lighting accents, and mirrors along the walls.",
+                "fileName": "DSC07640-HDR.jpg",
                 "mimeType": "",
-                "sizeInBytes": 2237553
+                "cropWidth": 2851.52,
+                "cropHeight": 2144,
+                "sizeInBytes": 8471960
               },
               "videoUrl": ""
             },
             {
               "image": {
-                "url": "https://storage-prod.twotaps.io/uploads/images/fe7c47c1-b96f-4f7a-b540-4ea91cfdcdb3/Copy-of-Jetts-5566.jpg?",
+                "url": "https://storage-prod.twotaps.io/uploads/images/b1b011e3-79cd-4f4b-935d-f6892ad802c7/DSC07645-HDR.jpg?cx=236.03&cy=0&cw=3751.93&ch=2821",
                 "type": "Image",
-                "width": 1365,
-                "height": 2048,
-                "altText": "free weights",
-                "fileName": "Copy-of-Jetts-5566.jpg",
+                "cropX": 236.03,
+                "cropY": 0,
+                "width": 4224,
+                "height": 2821,
+                "altText": "Modern gym interior with weightlifting benches, squat racks, weights, and strength training equipment in a spacious, well-lit room with large windows.",
+                "fileName": "DSC07645-HDR.jpg",
                 "mimeType": "",
-                "sizeInBytes": 2921056
+                "cropWidth": 3751.93,
+                "cropHeight": 2821,
+                "sizeInBytes": 12781389
               },
               "videoUrl": ""
             },
             {
               "image": {
-                "url": "https://storage-prod.twotaps.io/uploads/images/5ec94208-88da-49fe-934d-52af50d6c3ad/Copy-of-Jetts-5569.jpg?",
+                "url": "https://storage-prod.twotaps.io/uploads/images/69e85f22-aa3d-41a4-8e3e-5628321360fd/DSC07655-HDR.jpg?cx=235.53&cy=0&cw=3747.94&ch=2818",
                 "type": "Image",
-                "width": 1365,
-                "height": 2048,
-                "altText": "functional",
-                "fileName": "Copy-of-Jetts-5569.jpg",
+                "cropX": 235.53,
+                "cropY": 0,
+                "width": 4219,
+                "height": 2818,
+                "altText": "Spacious, modern gym interior with exercise machines, free weights, benches, and red ceiling lights, featuring motivational wall graphics.",
+                "fileName": "DSC07655-HDR.jpg",
                 "mimeType": "",
-                "sizeInBytes": 2295041
+                "cropWidth": 3747.94,
+                "cropHeight": 2818,
+                "sizeInBytes": 9866550
               },
               "videoUrl": ""
             },
             {
               "image": {
-                "url": "https://storage-prod.twotaps.io/uploads/images/703ff7be-96aa-4620-a411-d574e03399b0/Copy-of-Jetts-5643.jpg?",
+                "url": "https://storage-prod.twotaps.io/uploads/images/16b96fe9-9316-4636-8236-ff2b05b9e5c4/DSC07660-HDR.jpg?cx=235.36&cy=0&cw=3745.28&ch=2816",
                 "type": "Image",
-                "width": 1365,
-                "height": 2048,
-                "altText": "people",
-                "fileName": "Copy-of-Jetts-5643.jpg",
+                "cropX": 235.36,
+                "cropY": 0,
+                "width": 4216,
+                "height": 2816,
+                "altText": "Row of modern weight machines in a clean, well-lit gym with dark walls and carpeted flooring.",
+                "fileName": "DSC07660-HDR.jpg",
                 "mimeType": "",
-                "sizeInBytes": 2092171
+                "cropWidth": 3745.28,
+                "cropHeight": 2816,
+                "sizeInBytes": 11343553
               },
               "videoUrl": ""
             },
             {
               "image": {
-                "url": "https://storage-prod.twotaps.io/uploads/images/c3fbc3b2-2502-4e37-b669-7bdaa4438974/Copy-of-Jetts-6845.jpg?",
+                "url": "https://storage-prod.twotaps.io/uploads/images/5cb16fe0-4781-4a35-82ed-9b119cfddd7a/DSC07665-HDR.jpg?cx=235.02&cy=0&cw=3743.95&ch=2815",
                 "type": "Image",
-                "width": 2048,
-                "height": 1365,
-                "altText": "cables",
-                "fileName": "Copy-of-Jetts-6845.jpg",
+                "cropX": 235.02,
+                "cropY": 0,
+                "width": 4214,
+                "height": 2815,
+                "altText": "Modern gym with cardio machines lined up, large windows, and a motivational wall mural reading 'Live life on your terms.'",
+                "fileName": "DSC07665-HDR.jpg",
                 "mimeType": "",
-                "sizeInBytes": 1009398
+                "cropWidth": 3743.95,
+                "cropHeight": 2815,
+                "sizeInBytes": 10073521
               },
               "videoUrl": ""
             },
             {
               "image": {
-                "url": "https://storage-prod.twotaps.io/uploads/images/be4c8941-e766-4032-94d4-f57b6485c25b/Copy-of-WEB-Jetts-030.jpg?",
+                "url": "https://storage-prod.twotaps.io/uploads/images/374db02f-08ed-466e-9056-a1dc514caaed/DSC07706.jpg?cx=236.72&cy=0&cw=3766.56&ch=2832",
                 "type": "Image",
-                "width": 1366,
-                "height": 2048,
-                "altText": "people",
-                "fileName": "Copy-of-WEB-Jetts-030.jpg",
+                "cropX": 236.72,
+                "cropY": 0,
+                "width": 4240,
+                "height": 2832,
+                "altText": "Rows of dumbbells and barbells in a modern gym with people working out in the background.",
+                "fileName": "DSC07706.jpg",
                 "mimeType": "",
-                "sizeInBytes": 2524586
+                "cropWidth": 3766.56,
+                "cropHeight": 2832,
+                "sizeInBytes": 12458105
               },
               "videoUrl": ""
             }
           ]
         },
-        "planDescriptions": [
-          {
-            "planTitleMatch": "",
-            "inclusions": [],
-            "favoritePlan": "no"
-          }
-        ],
+        "planDescriptions": [],
         "locationType": "open"
       },
       "urlPath": "/gyms/grange",
