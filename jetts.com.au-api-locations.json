@@ -61,7 +61,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/hawthorn",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14961,
@@ -308,7 +312,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/baringa",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14963,
@@ -354,7 +362,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/ashmore",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14964,
@@ -606,7 +618,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/applecross",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14965,
@@ -821,7 +837,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/aveley",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14966,
@@ -938,7 +958,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/ballina",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14967,
@@ -1054,7 +1078,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/ashgrove",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14968,
@@ -1171,7 +1199,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/bassendean",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14969,
@@ -1614,7 +1646,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/baldivis",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14970,
@@ -1665,7 +1701,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/berwick",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14971,
@@ -1716,7 +1756,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/albany-creek",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14972,
@@ -1904,7 +1948,11 @@
         "newRejoinFlow": "no"
       },
       "urlPath": "/gyms/blackburn-north",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14973,
@@ -2080,7 +2128,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/beechboro",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14974,
@@ -2291,7 +2343,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/bli-bli",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14975,
@@ -2497,7 +2553,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/bracken-ridge",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14976,
@@ -2916,7 +2976,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/box-hill",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14977,
@@ -3056,7 +3120,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/brisbane-airport",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14978,
@@ -3109,7 +3177,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/bundaberg",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14979,
@@ -3272,7 +3344,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/bundoora",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14980,
@@ -3546,7 +3622,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/burpengary",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14981,
@@ -3589,7 +3669,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/burleigh-heads",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14982,
@@ -3639,7 +3723,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/caloundra",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14983,
@@ -3741,7 +3829,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/campsie",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14984,
@@ -3950,7 +4042,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/canning-vale-south",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14985,
@@ -3993,7 +4089,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/capalaba",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14986,
@@ -4043,7 +4143,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/canning-vale",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14987,
@@ -4092,7 +4196,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/chermside-west",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14988,
@@ -4142,7 +4250,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/caroline-springs",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14989,
@@ -4294,7 +4406,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/carrum-downs",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14990,
@@ -4344,7 +4460,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/cobblebank",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14991,
@@ -4388,7 +4508,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/coburg",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14992,
@@ -4437,7 +4561,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/coburg-north",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14993,
@@ -4588,7 +4716,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/cranbourne-west",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14994,
@@ -4794,7 +4926,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/coomera",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14995,
@@ -4837,7 +4973,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/elanora",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14996,
@@ -4880,7 +5020,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/ferny-grove",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14997,
@@ -4999,7 +5143,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/dianella",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14998,
@@ -5042,7 +5190,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/doncaster-east",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 14999,
@@ -5091,7 +5243,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/coolum",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15000,
@@ -5408,7 +5564,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/forest-glen",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15002,
@@ -5544,7 +5704,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/forest-lakes",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15003,
@@ -5712,7 +5876,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/fortitude-valley",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15004,
@@ -5762,7 +5930,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/geelong-west",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15005,
@@ -5999,7 +6171,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/fremantle",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15006,
@@ -6203,7 +6379,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/greenslopes",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15007,
@@ -6356,7 +6536,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/gumdale",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15008,
@@ -6399,7 +6583,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/gympie",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15009,
@@ -6518,7 +6706,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/grafton",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15010,
@@ -6561,7 +6753,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/hamilton",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15011,
@@ -6600,7 +6796,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/hallam",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15012,
@@ -6787,7 +6987,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/harrisdale",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15013,
@@ -6949,7 +7153,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/hervey-bay",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15014,
@@ -7057,7 +7265,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/helensvale",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15015,
@@ -7107,7 +7319,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/hillarys",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15016,
@@ -7159,7 +7375,11 @@
         "newRejoinFlow": "yes"
       },
       "urlPath": "/gyms/birtinya",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15017,
@@ -7295,7 +7515,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/kenmore",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15018,
@@ -7362,7 +7586,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/kallangur",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15021,
@@ -7405,7 +7633,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/langwarrin",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15022,
@@ -7645,7 +7877,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/lutwyche",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15023,
@@ -7780,7 +8016,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/lilydale",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15024,
@@ -7895,7 +8135,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/lynbrook",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15025,
@@ -8032,7 +8276,11 @@
         "newRejoinFlow": ""
       },
       "urlPath": "/gyms/mango-hill",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15026,
@@ -8185,7 +8433,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/maroochydore",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15027,
@@ -8228,7 +8480,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/mermaid-beach",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15030,
@@ -8329,7 +8585,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/mitchelton",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15031,
@@ -8792,7 +9052,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/mooloolaba",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15033,
@@ -8835,7 +9099,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/mornington",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15034,
@@ -8892,7 +9160,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/morningside",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15035,
@@ -8942,7 +9214,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/mt-gambier",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15036,
@@ -9163,7 +9439,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/mt-gravatt",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15037,
@@ -9213,7 +9493,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/mt-warren-park",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15038,
@@ -9256,7 +9540,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/mudgeeraba",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15039,
@@ -9299,7 +9587,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/murrumba-downs",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15040,
@@ -9341,7 +9633,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/narangba",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15042,
@@ -9391,7 +9687,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/nerang",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15043,
@@ -9508,7 +9808,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/neutral-bay",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15044,
@@ -9641,7 +9945,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/noosa",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15045,
@@ -9684,7 +9992,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/northmead",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15047,
@@ -9946,7 +10258,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/nowra",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15048,
@@ -9989,7 +10305,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/ocean-grove",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 757
+        }
+      ]
     },
     {
       "id": 15049,
@@ -10079,7 +10399,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/oconnor",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15050,
@@ -10141,7 +10465,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/pacific-pines",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15051,
@@ -10184,7 +10512,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/pakenham",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15052,
@@ -10227,7 +10559,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/palm-beach",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15053,
@@ -10276,7 +10612,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/penshurst",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15054,
@@ -10459,7 +10799,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/peregian",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15055,
@@ -10595,7 +10939,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/pimpama",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15056,
@@ -10645,7 +10993,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/point-cook",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15057,
@@ -10774,7 +11126,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/preston",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15058,
@@ -10817,7 +11173,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/redland-bay",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15060,
@@ -10881,7 +11241,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/rivervale",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15061,
@@ -10930,7 +11294,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/robina",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15062,
@@ -10973,7 +11341,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/rosanna",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15063,
@@ -11085,7 +11457,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/rockingham",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15064,
@@ -11135,7 +11511,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/scarborough",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15066,
@@ -11271,7 +11651,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/sippy-downs",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15067,
@@ -11400,7 +11784,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/willetton-southlands",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15068,
@@ -11450,7 +11838,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/spring-mountain",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15069,
@@ -11501,7 +11893,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/balcatta",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15070,
@@ -11615,7 +12011,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/st-leonards",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15071,
@@ -11658,7 +12058,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/strathpine",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15072,
@@ -11770,7 +12174,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/sunnybank-hills",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15073,
@@ -11850,7 +12258,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/taigum",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15074,
@@ -11900,7 +12312,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/taringa",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15075,
@@ -12064,7 +12480,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/templestowe",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15076,
@@ -12211,7 +12631,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/grange",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15077,
@@ -12534,7 +12958,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/varsity-lakes",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15078,
@@ -12669,7 +13097,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/victoria-park",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15080,
@@ -12719,7 +13151,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/wendouree",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15081,
@@ -12762,7 +13198,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/worongary",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15082,
@@ -12812,7 +13252,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/wynnum",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 15083,
@@ -13052,7 +13496,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/yokine",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 29017,
@@ -13174,7 +13622,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/beerwah",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 29079,
@@ -13309,7 +13761,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/toowoomba",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 29143,
@@ -13667,7 +14123,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/dakabin",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 29144,
@@ -13802,7 +14262,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/thornlands",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 29145,
@@ -13919,7 +14383,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/mickleham",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 29162,
@@ -14165,7 +14633,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/berrinba",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 29441,
@@ -14222,7 +14694,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/northam",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 29808,
@@ -14477,7 +14953,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/mt-duneed",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 34249,
@@ -14623,7 +15103,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/truganina",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 34250,
@@ -14773,7 +15257,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/kalamunda",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 34261,
@@ -14837,7 +15325,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/moorebank",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 35149,
@@ -14992,7 +15484,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/buderim",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 35150,
@@ -15216,7 +15712,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/carseldine",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 37290,
@@ -15389,7 +15889,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/joyner",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 39368,
@@ -15547,7 +16051,11 @@
         "locationType": "open"
       },
       "urlPath": "/gyms/clyde-north",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 40591,
@@ -15611,7 +16119,11 @@
         "newRejoinFlow": ""
       },
       "urlPath": "/gyms/toronto",
-      "campaigns": []
+      "campaigns": [
+        {
+          "id": 933
+        }
+      ]
     },
     {
       "id": 40680,
